@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import type { BucketListItem } from "@shared/schema";
-import HeroSection from "@/components/hero-section";
-import SearchFilters from "@/components/search-filters";
-import BucketListItemComponent from "@/components/bucket-list-item";
-import AddItemModal from "@/components/add-item-modal";
+import HeroSection from "../components/hero-section";
+import SearchFilters from "../components/search-filters";
+import BucketListItemComponent from "../components/bucket-list-item";
+import AddItemModal from "../components/add-item-modal";
 import { Mountain } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
@@ -51,7 +51,7 @@ export default function Home() {
             </div>
             <div className="flex items-center space-x-4">
               <span className="text-sm text-slate-600 hidden sm:block">
-                {stats?.completedItems || 0} completed
+                {(stats as any)?.completedItems || 0} completed
               </span>
               <div className="w-8 h-8 bg-ocean rounded-full flex items-center justify-center">
                 <span className="text-white text-sm font-medium">A</span>

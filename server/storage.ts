@@ -120,6 +120,7 @@ export class MemStorage implements IStorage {
     const item: BucketListItem = {
       ...insertItem,
       id,
+      description: insertItem.description || null,
       createdAt: new Date(),
       completedAt: null,
     };

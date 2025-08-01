@@ -112,6 +112,7 @@ export default function AddItemModal({ isOpen, onClose }: AddItemModalProps) {
                       placeholder="Describe your adventure and why it's special to you..."
                       rows={3}
                       {...field}
+                      value={field.value || ""}
                       className="rounded-xl resize-none"
                     />
                   </FormControl>
